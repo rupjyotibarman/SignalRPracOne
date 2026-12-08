@@ -1,0 +1,63 @@
+@{
+    ViewData["Title"] = "Notifications";
+}
+
+<style>
+    body { font-family: Segoe UI, Arial, sans-serif; background: #f4f6f8; margin: 0; padding: 40px; }
+    .card { max-width: 520px; margin: auto; background: #fff; padding: 24px; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,.1); }
+    h2 { margin-top: 0; }
+    #status { font-size: 14px; margin-bottom: 12px; }
+    .connected { color: #198754; }
+    .disconnected { color: #dc3545; }
+    button { background: #0d6efd; color: #fff; border: 0; padding: 10px 18px; border-radius: 4px; cursor: pointer; }
+    button:disabled { background: #9ec5fe; cursor: not-allowed; }
+    ul { list-style: none; padding: 0; margin-top: 20px; }
+    li { background: #e7f1ff; border-left: 4px solid #0d6efd; padding: 8px 12px; margin-bottom: 8px; border-radius: 4px; }
+    li small { display: block; color: #666; }
+</style>
+
+<div class="card">
+    <h2>Real-Time Notifications</h2>
+    <div id="status" class="disconnected">Connecting...</div>
+    <button id="sendBtn" disabled>Send Notification</button>
+    <ul id="messages"></ul>
+</div>
+
+@section Scripts {
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/microsoft-signalr/8.0.7/signalr.min.js"></script>
+    <script>
+        const status = document.getElementById("status");
+        const sendBtn = document.getElementById("sendBtn");
+        const messages = document.getElementById("messages");
+
+        const connection = new signalR.HubConnectionBuilder()
+            .withUrl("/notificationhub")
+            .withAutomaticReconnect()
+            .build();
+
+        connection.on("ReceiveNotification", message => {
+            const li = document.createElement("li");
+            li.textContent = message;
+            const time = document.createElement("small");
+            time.textContent = new Date().toLocaleTimeString();
+            li.appendChild(time);
+            messages.prepend(li);
+        });
+
+        function setStatus(text, ok) {
+            status.textContent = text;
+            status.className = ok ? "connected" : "disconnected";
+            sendBtn.disabled = !ok;
+        }
+
+        connection.onreconnecting(() => setStatus("Reconnecting...", false));
+        connection.onreconnected(() => setStatus("Connected", true));
+        connection.onclose(() => setStatus("Disconnected", false));
+
+        connection.start()
+            .then(() => setStatus("Connected", true))
+            .catch(err => setStatus("Connection failed: " + err, false));
+
+        sendBtn.addEventListener("click", () => fetch("/Notification/SendNotification"));
+    </script>
+}
