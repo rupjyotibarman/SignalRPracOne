@@ -17,6 +17,15 @@
     {
       "AbsoluteMoniker": "D:0:0:{1CCB96F5-B0BF-4A3A-A0F6-129F867435C8}|RealTimeNotificationDemo\\RealTimeNotificationDemo.csproj|c:\\users\\baru590\\onedrive - hp inc\\documents\\selflearning\\myprojectpractice\\signalrpracone\\realtimenotificationdemo\\realtimenotificationdemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{1CCB96F5-B0BF-4A3A-A0F6-129F867435C8}|RealTimeNotificationDemo\\RealTimeNotificationDemo.csproj|solutionrelative:realtimenotificationdemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\BaRu590\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\-2133126839\\Privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\BaRu590\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\-2060982193\\_ValidationScriptsPartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\BaRu590\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\-2060982193\\_Layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
     }
   ],
   "DocumentGroupContainers": [
@@ -26,8 +35,47 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 5,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "_Layout.cshtml.css",
+              "DocumentMoniker": "C:\\Users\\BaRu590\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\-2060982193\\_Layout.cshtml.css",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\-2060982193\\_Layout.cshtml.css",
+              "ToolTip": "C:\\Users\\BaRu590\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\-2060982193\\_Layout.cshtml.css",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\-2060982193\\_Layout.cshtml.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-12-08T07:06:06.593Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\BaRu590\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\-2060982193\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\-2060982193\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "C:\\Users\\BaRu590\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\-2060982193\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\-2060982193\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-08T07:06:06.522Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\BaRu590\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\-2133126839\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\-2133126839\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\BaRu590\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\-2133126839\\Privacy.cshtml",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\-2133126839\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-08T07:06:06.364Z",
+              "EditorCaption": ""
+            },
             {
               "$type": "Document",
               "DocumentIndex": 3,

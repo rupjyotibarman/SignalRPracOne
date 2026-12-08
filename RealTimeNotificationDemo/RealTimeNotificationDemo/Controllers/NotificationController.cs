@@ -15,6 +15,7 @@ namespace RealTimeNotificationDemo.Controllers
 
         public async Task<IActionResult> SendNotification()
         {
+            
             await _hubContext.Clients.All.SendAsync("ReceiveNotification", "This is a real-time notification from the server!");
             return Ok(new { Message = "Notification sent successfully." });
         }

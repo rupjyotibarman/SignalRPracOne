@@ -1,0 +1,170 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\BaRu590\\OneDrive - HP Inc\\Documents\\SelfLearning\\MyProjectPractice\\SignalRPracOne\\ChatApp\\ChatApplication\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4B9ECBF3-7B30-4913-893E-EE69158C385C}|ChatApplication\\ChatApplication.csproj|c:\\users\\baru590\\onedrive - hp inc\\documents\\selflearning\\myprojectpractice\\signalrpracone\\chatapp\\chatapplication\\chatapplication\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4B9ECBF3-7B30-4913-893E-EE69158C385C}|ChatApplication\\ChatApplication.csproj|solutionrelative:chatapplication\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B9ECBF3-7B30-4913-893E-EE69158C385C}|ChatApplication\\ChatApplication.csproj|c:\\users\\baru590\\onedrive - hp inc\\documents\\selflearning\\myprojectpractice\\signalrpracone\\chatapp\\chatapplication\\chatapplication\\hubs\\chathub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B9ECBF3-7B30-4913-893E-EE69158C385C}|ChatApplication\\ChatApplication.csproj|solutionrelative:chatapplication\\hubs\\chathub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B9ECBF3-7B30-4913-893E-EE69158C385C}|ChatApplication\\ChatApplication.csproj|c:\\users\\baru590\\onedrive - hp inc\\documents\\selflearning\\myprojectpractice\\signalrpracone\\chatapp\\chatapplication\\chatapplication\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B9ECBF3-7B30-4913-893E-EE69158C385C}|ChatApplication\\ChatApplication.csproj|solutionrelative:chatapplication\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\BaRu590\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\-251312150\\Privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\BaRu590\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\-1869929340\\Error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\BaRu590\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\-1869929340\\_ValidationScriptsPartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\BaRu590\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1655173499\\ErrorViewModel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\BaRu590\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\-1374360021\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\BaRu590\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1888236809\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\BaRu590\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1888236809\\site.css",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\..\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1888236809\\site.css",
+              "ToolTip": "C:\\Users\\BaRu590\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1888236809\\site.css",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\..\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1888236809\\site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-12-08T18:38:38.751Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "site.js",
+              "DocumentMoniker": "C:\\Users\\BaRu590\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\-1374360021\\site.js",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\..\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\-1374360021\\site.js",
+              "ToolTip": "C:\\Users\\BaRu590\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\-1374360021\\site.js",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\..\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\-1374360021\\site.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-12-08T18:38:38.675Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\BaRu590\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1655173499\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\..\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1655173499\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\BaRu590\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1655173499\\ErrorViewModel.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\..\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\1655173499\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T18:38:38.528Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\BaRu590\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\-1869929340\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\..\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\-1869929340\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "C:\\Users\\BaRu590\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\-1869929340\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\..\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\-1869929340\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-08T18:38:38.456Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "C:\\Users\\BaRu590\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\-1869929340\\Error.cshtml",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\..\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\-1869929340\\Error.cshtml",
+              "ToolTip": "C:\\Users\\BaRu590\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\-1869929340\\Error.cshtml",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\..\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\-1869929340\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-08T18:38:38.383Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\BaRu590\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\-251312150\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\..\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\-251312150\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\BaRu590\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\-251312150\\Privacy.cshtml",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\..\\AppData\\Local\\Temp\\CopilotBaseline\\Deleted\\-251312150\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-08T18:38:38.19Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\BaRu590\\OneDrive - HP Inc\\Documents\\SelfLearning\\MyProjectPractice\\SignalRPracOne\\ChatApp\\ChatApplication\\ChatApplication\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "ChatApplication\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\BaRu590\\OneDrive - HP Inc\\Documents\\SelfLearning\\MyProjectPractice\\SignalRPracOne\\ChatApp\\ChatApplication\\ChatApplication\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "ChatApplication\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAADAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-08T18:02:15.249Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ChatHub.cs",
+              "DocumentMoniker": "C:\\Users\\BaRu590\\OneDrive - HP Inc\\Documents\\SelfLearning\\MyProjectPractice\\SignalRPracOne\\ChatApp\\ChatApplication\\ChatApplication\\Hubs\\ChatHub.cs",
+              "RelativeDocumentMoniker": "ChatApplication\\Hubs\\ChatHub.cs",
+              "ToolTip": "C:\\Users\\BaRu590\\OneDrive - HP Inc\\Documents\\SelfLearning\\MyProjectPractice\\SignalRPracOne\\ChatApp\\ChatApplication\\ChatApplication\\Hubs\\ChatHub.cs",
+              "RelativeToolTip": "ChatApplication\\Hubs\\ChatHub.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAuwBEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T11:21:08.506Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\BaRu590\\OneDrive - HP Inc\\Documents\\SelfLearning\\MyProjectPractice\\SignalRPracOne\\ChatApp\\ChatApplication\\ChatApplication\\Program.cs",
+              "RelativeDocumentMoniker": "ChatApplication\\Program.cs",
+              "ToolTip": "C:\\Users\\BaRu590\\OneDrive - HP Inc\\Documents\\SelfLearning\\MyProjectPractice\\SignalRPracOne\\ChatApp\\ChatApplication\\ChatApplication\\Program.cs",
+              "RelativeToolTip": "ChatApplication\\Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABcAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T11:29:42.216Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

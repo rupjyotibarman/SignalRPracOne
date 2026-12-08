@@ -1,0 +1,74 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\BaRu590\\OneDrive - HP Inc\\Documents\\SelfLearning\\MyProjectPractice\\SignalRPracOne\\ChatApp\\ChatApplication\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4B9ECBF3-7B30-4913-893E-EE69158C385C}|ChatApplication\\ChatApplication.csproj|c:\\users\\baru590\\onedrive - hp inc\\documents\\selflearning\\myprojectpractice\\signalrpracone\\chatapp\\chatapplication\\chatapplication\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4B9ECBF3-7B30-4913-893E-EE69158C385C}|ChatApplication\\ChatApplication.csproj|solutionrelative:chatapplication\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B9ECBF3-7B30-4913-893E-EE69158C385C}|ChatApplication\\ChatApplication.csproj|c:\\users\\baru590\\onedrive - hp inc\\documents\\selflearning\\myprojectpractice\\signalrpracone\\chatapp\\chatapplication\\chatapplication\\hubs\\chathub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B9ECBF3-7B30-4913-893E-EE69158C385C}|ChatApplication\\ChatApplication.csproj|solutionrelative:chatapplication\\hubs\\chathub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B9ECBF3-7B30-4913-893E-EE69158C385C}|ChatApplication\\ChatApplication.csproj|c:\\users\\baru590\\onedrive - hp inc\\documents\\selflearning\\myprojectpractice\\signalrpracone\\chatapp\\chatapplication\\chatapplication\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B9ECBF3-7B30-4913-893E-EE69158C385C}|ChatApplication\\ChatApplication.csproj|solutionrelative:chatapplication\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\BaRu590\\OneDrive - HP Inc\\Documents\\SelfLearning\\MyProjectPractice\\SignalRPracOne\\ChatApp\\ChatApplication\\ChatApplication\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "ChatApplication\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\BaRu590\\OneDrive - HP Inc\\Documents\\SelfLearning\\MyProjectPractice\\SignalRPracOne\\ChatApp\\ChatApplication\\ChatApplication\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "ChatApplication\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAADAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-08T18:02:15.249Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ChatHub.cs",
+              "DocumentMoniker": "C:\\Users\\BaRu590\\OneDrive - HP Inc\\Documents\\SelfLearning\\MyProjectPractice\\SignalRPracOne\\ChatApp\\ChatApplication\\ChatApplication\\Hubs\\ChatHub.cs",
+              "RelativeDocumentMoniker": "ChatApplication\\Hubs\\ChatHub.cs",
+              "ToolTip": "C:\\Users\\BaRu590\\OneDrive - HP Inc\\Documents\\SelfLearning\\MyProjectPractice\\SignalRPracOne\\ChatApp\\ChatApplication\\ChatApplication\\Hubs\\ChatHub.cs",
+              "RelativeToolTip": "ChatApplication\\Hubs\\ChatHub.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAuwBEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T11:21:08.506Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\BaRu590\\OneDrive - HP Inc\\Documents\\SelfLearning\\MyProjectPractice\\SignalRPracOne\\ChatApp\\ChatApplication\\ChatApplication\\Program.cs",
+              "RelativeDocumentMoniker": "ChatApplication\\Program.cs",
+              "ToolTip": "C:\\Users\\BaRu590\\OneDrive - HP Inc\\Documents\\SelfLearning\\MyProjectPractice\\SignalRPracOne\\ChatApp\\ChatApplication\\ChatApplication\\Program.cs",
+              "RelativeToolTip": "ChatApplication\\Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABcAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T11:29:42.216Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
